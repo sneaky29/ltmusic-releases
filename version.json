@@ -1,14 +1,14 @@
 {
-  "versionCode": 10,
-  "versionName": "3.3.0",
-  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.0/LTMusic-v3.3.0-release.apk",
-  "apkSha256": "6170fc0b5ff568af11b73125b6226a9c384e1e8efaf4bc17d38e69b413a9f21a",
-  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.0/LTMusic-v3.3.0-song-song.apk",
-  "parallelApkSha256": "3609f0ab97f0400c2bbb7d2a43e720593913d850a4fad32c5d8d80d59e08cadf",
-  "changelog": "v3.3.0: Thanh tiến trình sao chổi mờ mịn ColorOS 17, logo chú ếch sắc nét, chọn đầu ra âm thanh (Loa/Bluetooth/USB), xóa góc đỏ thừa, cắt khoảng lặng thật, đảo thứ tự hàng chờ, toast 5s, tắt huy hiệu NEW đã xem và lời Karaoke nền mờ trên màn khóa OPPO.",
-  "publishedAt": "2026-12-23T18:01:41Z",
+  "versionCode": 11,
+  "versionName": "3.3.1",
+  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.1/LTMusic-v3.3.1-release.apk",
+  "apkSha256": "a0194edce980ae73d520aa28d0ad0be9cb7874f163de9e49982cb1b093c0b6e5",
+  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.1/LTMusic-v3.3.1-song-song.apk",
+  "parallelApkSha256": "348dfb95501daa42de40653c21536798019d23fb3329f12fcf2e13e9dc12b874",
+  "changelog": "v3.3.1 (Build 11): Sửa lỗi mất ảnh bìa (hiện nốt nhạc xám) trên màn hình khóa OPPO Find X9 Ultra / ColorOS 17; tách riêng 2 chế độ: (1) Lời nhỏ ở thẻ phát bên dưới vẫn giữ nguyên ảnh nền bài hát Ultra-HD sắc nét, (2) Lời nhạc toàn màn hình khóa trên nền bài hát làm mờ đều (hỗ trợ cả poster MediaSession không cần quyền lẫn màn hình khóa lời Karaoke 120Hz tràn viền LockscreenLyricsActivity); thêm nút chuyển nhanh ngay trên thẻ phát màn hình khóa, tab Lời bài hát và mục Cài đặt > Màn hình khóa.",
+  "publishedAt": "2026-12-23T18:29:46Z",
   "iosVersionName": "3.1.5",
   "iosBuildNumber": 11,
-  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.0/LTMusic-v3.1.5-Universal.ipa",
-  "iosChangelog": "v3.3.0: Thanh tiến trình sao chổi mờ mịn ColorOS 17, logo chú ếch sắc nét, chọn đầu ra âm thanh (Loa/Bluetooth/USB), xóa góc đỏ thừa, cắt khoảng lặng thật, đảo thứ tự hàng chờ, toast 5s, tắt huy hiệu NEW đã xem và lời Karaoke nền mờ trên màn khóa OPPO."
+  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.1/LTMusic-v3.1.5-Universal.ipa",
+  "iosChangelog": "v3.3.1 (Build 11): Sửa lỗi mất ảnh bìa (hiện nốt nhạc xám) trên màn hình khóa OPPO Find X9 Ultra / ColorOS 17; tách riêng 2 chế độ: (1) Lời nhỏ ở thẻ phát bên dưới vẫn giữ nguyên ảnh nền bài hát Ultra-HD sắc nét, (2) Lời nhạc toàn màn hình khóa trên nền bài hát làm mờ đều (hỗ trợ cả poster MediaSession không cần quyền lẫn màn hình khóa lời Karaoke 120Hz tràn viền LockscreenLyricsActivity); thêm nút chuyển nhanh ngay trên thẻ phát màn hình khóa, tab Lời bài hát và mục Cài đặt > Màn hình khóa."
 }
