@@ -1,14 +1,14 @@
 {
-  "versionCode": 9,
-  "versionName": "3.2.0",
-  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.2.0/LTMusic-v3.2.0-release.apk",
-  "apkSha256": "868fa4d53c53add6595da0352a93bd32d2bcca5280f2eb916e64a90aa0d27d2e",
-  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.2.0/LTMusic-v3.2.0-song-song.apk",
-  "parallelApkSha256": "4c46e463a847b7dca5beca44230ac0b384b045a3d9bba5f3cb94bfe0f2a97423",
-  "changelog": "v3.2.0: Thanh tiến trình phát sáng sao chổi đổi màu theo bài hát (ColorOS 17), nút Phát/Tạm dừng biến hình động, menu & giao diện kính lỏng iOS 27 và Cài đặt trong suốt nổi bật chủ đề.",
-  "publishedAt": "2026-12-23T17:02:52Z",
+  "versionCode": 10,
+  "versionName": "3.3.0",
+  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.0/LTMusic-v3.3.0-release.apk",
+  "apkSha256": "6170fc0b5ff568af11b73125b6226a9c384e1e8efaf4bc17d38e69b413a9f21a",
+  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.0/LTMusic-v3.3.0-song-song.apk",
+  "parallelApkSha256": "3609f0ab97f0400c2bbb7d2a43e720593913d850a4fad32c5d8d80d59e08cadf",
+  "changelog": "v3.3.0: Thanh tiến trình sao chổi mờ mịn ColorOS 17, logo chú ếch sắc nét, chọn đầu ra âm thanh (Loa/Bluetooth/USB), xóa góc đỏ thừa, cắt khoảng lặng thật, đảo thứ tự hàng chờ, toast 5s, tắt huy hiệu NEW đã xem và lời Karaoke nền mờ trên màn khóa OPPO.",
+  "publishedAt": "2026-12-23T18:01:41Z",
   "iosVersionName": "3.1.5",
   "iosBuildNumber": 11,
-  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.2.0/LTMusic-v3.1.5-Universal.ipa",
-  "iosChangelog": "v3.2.0: Thanh tiến trình phát sáng sao chổi đổi màu theo bài hát (ColorOS 17), nút Phát/Tạm dừng biến hình động, menu & giao diện kính lỏng iOS 27 và Cài đặt trong suốt nổi bật chủ đề."
+  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.0/LTMusic-v3.1.5-Universal.ipa",
+  "iosChangelog": "v3.3.0: Thanh tiến trình sao chổi mờ mịn ColorOS 17, logo chú ếch sắc nét, chọn đầu ra âm thanh (Loa/Bluetooth/USB), xóa góc đỏ thừa, cắt khoảng lặng thật, đảo thứ tự hàng chờ, toast 5s, tắt huy hiệu NEW đã xem và lời Karaoke nền mờ trên màn khóa OPPO."
 }
