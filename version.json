@@ -1,0 +1,14 @@
+{
+  "versionCode": 8,
+  "versionName": "3.1.2",
+  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.1.2/LTMusic-v3.1.2-release.apk",
+  "apkSha256": "73d56d5ce9272e2effac6efb50670dfd6046bf9eac6d5b2c500bbeac1ce8d1fa",
+  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.1.2/LTMusic-v3.1.2-song-song.apk",
+  "parallelApkSha256": "8addef73667eb8de3f278f58a15fd7a16e417e6ad3d65fc534ad903c149cef41",
+  "changelog": "Tích hợp tự động cập nhật Online (OTA) ngay trong ứng dụng (Android v3.1.2 + iOS/iPadOS v3.1.4 hỗ trợ TrollStore 1 chạm & ESign).",
+  "publishedAt": "2026-12-23T16:06:20Z",
+  "iosVersionName": "3.1.4",
+  "iosBuildNumber": 10,
+  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.1.2/LTMusic-v3.1.4-Universal.ipa",
+  "iosChangelog": "Tích hợp tự động cập nhật Online (OTA) ngay trong ứng dụng (Android v3.1.2 + iOS/iPadOS v3.1.4 hỗ trợ TrollStore 1 chạm & ESign)."
+}
