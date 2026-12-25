@@ -1,14 +1,14 @@
 {
-  "versionCode": 11,
-  "versionName": "3.3.1",
-  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.1/LTMusic-v3.3.1-release.apk",
-  "apkSha256": "a0194edce980ae73d520aa28d0ad0be9cb7874f163de9e49982cb1b093c0b6e5",
-  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.1/LTMusic-v3.3.1-song-song.apk",
-  "parallelApkSha256": "348dfb95501daa42de40653c21536798019d23fb3329f12fcf2e13e9dc12b874",
-  "changelog": "v3.3.1 (Android Build 11 · iOS/iPadOS Build 12): Đồng bộ 100% tính năng giữa APK và IPA — icon ếch xanh nền kem sắc nét, thanh tiến trình sao chổi Gaussian theo màu bài hát kiểu ColorOS 17 + thấu kính giọt nước 3D iOS 27, nút Phát/Dừng biến hình động, kính Cài đặt siêu mờ nhìn xuyên chủ đề, dock trượt đàn hồi, xóa ngoặc góc thừa, nút chuyển đầu ra âm thanh ngay hàng âm lượng (AVRoutePickerView), cắt khoảng lặng đầu/cuối bài, sắp xếp/đảo thứ tự hàng chờ, toast tự tắt 5s, tắt huy hiệu NEW vĩnh viễn và 2 chế độ lời nhạc màn hình khóa (Lời nhỏ dưới thẻ giữ ảnh bìa gốc vs Lời toàn màn hình nền mờ Karaoke).",
-  "publishedAt": "2026-12-24T04:13:06Z",
-  "iosVersionName": "3.3.1",
-  "iosBuildNumber": 12,
-  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.1/LTMusic-v3.3.1-Universal.ipa",
-  "iosChangelog": "v3.3.1 (Android Build 11 · iOS/iPadOS Build 12): Đồng bộ 100% tính năng giữa APK và IPA — icon ếch xanh nền kem sắc nét, thanh tiến trình sao chổi Gaussian theo màu bài hát kiểu ColorOS 17 + thấu kính giọt nước 3D iOS 27, nút Phát/Dừng biến hình động, kính Cài đặt siêu mờ nhìn xuyên chủ đề, dock trượt đàn hồi, xóa ngoặc góc thừa, nút chuyển đầu ra âm thanh ngay hàng âm lượng (AVRoutePickerView), cắt khoảng lặng đầu/cuối bài, sắp xếp/đảo thứ tự hàng chờ, toast tự tắt 5s, tắt huy hiệu NEW vĩnh viễn và 2 chế độ lời nhạc màn hình khóa (Lời nhỏ dưới thẻ giữ ảnh bìa gốc vs Lời toàn màn hình nền mờ Karaoke)."
+  "versionCode": 12,
+  "versionName": "3.3.2",
+  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.2/LTMusic-v3.3.2-release.apk",
+  "apkSha256": "dfb4ba6095c5ad77c8736d8600fdf766cc375a22d84f795ad5629b729bddf095",
+  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.2/LTMusic-v3.3.2-song-song.apk",
+  "parallelApkSha256": "14894e74c92d43ef75f6374c70968c383c0590cf4537143e57c2d22ac8f63a57",
+  "changelog": "v3.3.2 (Android Build 12 · iOS/iPadOS Build 13): Tối ưu chuyển động Lời bài hát 120Hz siêu mượt trên cả APK & IPA (nội suy đồng hồ âm thanh theo từng khung hình 120Hz, giữ cỡ chữ gốc cố định biến đổi scale/opacity/wave thuần GPU không nhảy dòng, spring auto-scroll vào đúng tiêu điểm 34–40%, tạm dừng cuộn 3.2s khi vuốt tay, vệt sáng Karaoke & dấu chấm chuyển đoạn nhạc). Tối ưu toàn diện iPad Pro 2020 ProMotion 120Hz (mở khóa CADisableMinimumFrameDuration, bộ kích xung ProMotionDisplayBooster, cô lập PlaybackClock chống bão re-render, tăng tốc nền động bằng Metal GPU .drawingGroup(), mở khóa TimelineView 120Hz, dùng nền mờ sẵn trong RAM cho màn khóa lời 0% chi phí blur GPU, ảo hóa LazyVStack cho Thư viện/Playlist lớn & thêm nút bật/tắt ProMotion 120Hz trong Cài đặt).",
+  "publishedAt": "2026-12-25T10:59:54Z",
+  "iosVersionName": "3.3.2",
+  "iosBuildNumber": 13,
+  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.2/LTMusic-v3.3.2-Universal.ipa",
+  "iosChangelog": "v3.3.2 (Android Build 12 · iOS/iPadOS Build 13): Tối ưu chuyển động Lời bài hát 120Hz siêu mượt trên cả APK & IPA (nội suy đồng hồ âm thanh theo từng khung hình 120Hz, giữ cỡ chữ gốc cố định biến đổi scale/opacity/wave thuần GPU không nhảy dòng, spring auto-scroll vào đúng tiêu điểm 34–40%, tạm dừng cuộn 3.2s khi vuốt tay, vệt sáng Karaoke & dấu chấm chuyển đoạn nhạc). Tối ưu toàn diện iPad Pro 2020 ProMotion 120Hz (mở khóa CADisableMinimumFrameDuration, bộ kích xung ProMotionDisplayBooster, cô lập PlaybackClock chống bão re-render, tăng tốc nền động bằng Metal GPU .drawingGroup(), mở khóa TimelineView 120Hz, dùng nền mờ sẵn trong RAM cho màn khóa lời 0% chi phí blur GPU, ảo hóa LazyVStack cho Thư viện/Playlist lớn & thêm nút bật/tắt ProMotion 120Hz trong Cài đặt)."
 }
