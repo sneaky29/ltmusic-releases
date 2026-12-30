@@ -1,14 +1,14 @@
 {
   "versionCode": 12,
   "versionName": "3.3.2",
-  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.2/LTMusic-v3.3.2-release.apk",
+  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.4.0/LTMusic-v3.3.2-release.apk",
   "apkSha256": "dfb4ba6095c5ad77c8736d8600fdf766cc375a22d84f795ad5629b729bddf095",
-  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.2/LTMusic-v3.3.2-song-song.apk",
+  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.4.0/LTMusic-v3.3.2-song-song.apk",
   "parallelApkSha256": "14894e74c92d43ef75f6374c70968c383c0590cf4537143e57c2d22ac8f63a57",
-  "changelog": "v3.3.2 (Android Build 12 · iOS/iPadOS Build 13): Tối ưu chuyển động Lời bài hát 120Hz siêu mượt trên cả APK & IPA (nội suy đồng hồ âm thanh theo từng khung hình 120Hz, giữ cỡ chữ gốc cố định biến đổi scale/opacity/wave thuần GPU không nhảy dòng, spring auto-scroll vào đúng tiêu điểm 34–40%, tạm dừng cuộn 3.2s khi vuốt tay, vệt sáng Karaoke & dấu chấm chuyển đoạn nhạc). Tối ưu toàn diện iPad Pro 2020 ProMotion 120Hz (mở khóa CADisableMinimumFrameDuration, bộ kích xung ProMotionDisplayBooster, cô lập PlaybackClock chống bão re-render, tăng tốc nền động bằng Metal GPU .drawingGroup(), mở khóa TimelineView 120Hz, dùng nền mờ sẵn trong RAM cho màn khóa lời 0% chi phí blur GPU, ảo hóa LazyVStack cho Thư viện/Playlist lớn & thêm nút bật/tắt ProMotion 120Hz trong Cài đặt).",
-  "publishedAt": "2026-12-25T10:59:54Z",
-  "iosVersionName": "3.3.2",
-  "iosBuildNumber": 13,
-  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.3.2/LTMusic-v3.3.2-Universal.ipa",
-  "iosChangelog": "v3.3.2 (Android Build 12 · iOS/iPadOS Build 13): Tối ưu chuyển động Lời bài hát 120Hz siêu mượt trên cả APK & IPA (nội suy đồng hồ âm thanh theo từng khung hình 120Hz, giữ cỡ chữ gốc cố định biến đổi scale/opacity/wave thuần GPU không nhảy dòng, spring auto-scroll vào đúng tiêu điểm 34–40%, tạm dừng cuộn 3.2s khi vuốt tay, vệt sáng Karaoke & dấu chấm chuyển đoạn nhạc). Tối ưu toàn diện iPad Pro 2020 ProMotion 120Hz (mở khóa CADisableMinimumFrameDuration, bộ kích xung ProMotionDisplayBooster, cô lập PlaybackClock chống bão re-render, tăng tốc nền động bằng Metal GPU .drawingGroup(), mở khóa TimelineView 120Hz, dùng nền mờ sẵn trong RAM cho màn khóa lời 0% chi phí blur GPU, ảo hóa LazyVStack cho Thư viện/Playlist lớn & thêm nút bật/tắt ProMotion 120Hz trong Cài đặt)."
+  "changelog": "iOS/iPadOS v3.4.0: Nâng cấp toàn bộ giao diện sang Liquid Glass thấu kính khúc xạ 120Hz (thanh trượt mở rộng thấu kính trong suốt, công tắc kính trượt, thanh tab thấu kính, nút giọt nước hợp nhất, bộ đếm trống số), tối ưu lại Trang chủ nghe nhạc Bento + Đài phát AI Smart Mixes và gợi ý bài hát cá nhân hóa theo thói quen nghe nhạc.",
+  "publishedAt": "2026-12-30T02:45:06Z",
+  "iosVersionName": "3.4.0",
+  "iosBuildNumber": 14,
+  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.4.0/LTMusic-v3.4.0-Universal.ipa",
+  "iosChangelog": "iOS/iPadOS v3.4.0: Nâng cấp toàn bộ giao diện sang Liquid Glass thấu kính khúc xạ 120Hz (thanh trượt mở rộng thấu kính trong suốt, công tắc kính trượt, thanh tab thấu kính, nút giọt nước hợp nhất, bộ đếm trống số), tối ưu lại Trang chủ nghe nhạc Bento + Đài phát AI Smart Mixes và gợi ý bài hát cá nhân hóa theo thói quen nghe nhạc."
 }
