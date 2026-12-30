@@ -1,14 +1,14 @@
 {
   "versionCode": 12,
   "versionName": "3.3.2",
-  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.5.0/LTMusic-v3.3.2-release.apk",
+  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.6.0/LTMusic-v3.3.2-release.apk",
   "apkSha256": "dfb4ba6095c5ad77c8736d8600fdf766cc375a22d84f795ad5629b729bddf095",
-  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.5.0/LTMusic-v3.3.2-song-song.apk",
+  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.6.0/LTMusic-v3.3.2-song-song.apk",
   "parallelApkSha256": "14894e74c92d43ef75f6374c70968c383c0590cf4537143e57c2d22ac8f63a57",
   "changelog": "iOS/iPadOS v3.4.0: Nâng cấp toàn bộ giao diện sang Liquid Glass thấu kính khúc xạ 120Hz (thanh trượt mở rộng thấu kính trong suốt, công tắc kính trượt, thanh tab thấu kính, nút giọt nước hợp nhất, bộ đếm trống số), tối ưu lại Trang chủ nghe nhạc Bento + Đài phát AI Smart Mixes và gợi ý bài hát cá nhân hóa theo thói quen nghe nhạc.",
-  "publishedAt": "2026-12-30T03:38:04Z",
-  "iosVersionName": "3.5.0",
-  "iosBuildNumber": 15,
-  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.5.0/LTMusic-v3.5.0-Universal.ipa",
-  "iosChangelog": "LTMusic iOS/iPadOS v3.5.0 (build 15) làm mới giao diện Liquid Glass, thêm viền khúc xạ cho ảnh bìa và thấu kính trượt theo ngón tay. Trình phát và Cài đặt tự chia hai cột trên iPad khi đủ rộng. Tối ưu tải ảnh, nền động và lời karaoke cho iPad Pro 2020. Hỗ trợ từ iOS và iPadOS 16.0."
+  "publishedAt": "2026-12-30T04:14:05Z",
+  "iosVersionName": "3.6.0",
+  "iosBuildNumber": 16,
+  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.6.0/LTMusic-v3.6.0-Universal.ipa",
+  "iosChangelog": "LTMusic iOS/iPadOS 3.6.0 (build 16) thêm thấu kính Metal cho tab, công tắc, thanh tua, EQ và âm lượng. Chữ và biểu tượng phóng đại khi kéo, mép kính bắt sáng theo ngón tay. Nút hành động và ô tìm kiếm có hiệu ứng giọt nước. Giữ ổn định vị trí thanh tua khi lời bài hát thay đổi. Hỗ trợ iOS và iPadOS từ 16.0."
 }
