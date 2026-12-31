@@ -1,14 +1,14 @@
 {
-  "versionCode": 12,
-  "versionName": "3.3.2",
-  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.6.0/LTMusic-v3.3.2-release.apk",
-  "apkSha256": "dfb4ba6095c5ad77c8736d8600fdf766cc375a22d84f795ad5629b729bddf095",
-  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.6.0/LTMusic-v3.3.2-song-song.apk",
-  "parallelApkSha256": "14894e74c92d43ef75f6374c70968c383c0590cf4537143e57c2d22ac8f63a57",
-  "changelog": "iOS/iPadOS v3.4.0: Nâng cấp toàn bộ giao diện sang Liquid Glass thấu kính khúc xạ 120Hz (thanh trượt mở rộng thấu kính trong suốt, công tắc kính trượt, thanh tab thấu kính, nút giọt nước hợp nhất, bộ đếm trống số), tối ưu lại Trang chủ nghe nhạc Bento + Đài phát AI Smart Mixes và gợi ý bài hát cá nhân hóa theo thói quen nghe nhạc.",
-  "publishedAt": "2026-12-30T04:14:05Z",
+  "versionCode": 14,
+  "versionName": "3.8.0",
+  "apkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.8.0/LTMusic-v3.8.0-release.apk",
+  "apkSha256": "9509555ddac702b03d9803ec53e4c2e1d9be53f6d3926df11b45c209b78f4837",
+  "parallelApkUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.8.0/LTMusic-v3.8.0-song-song.apk",
+  "parallelApkSha256": "edab5aab270b8cd9ae4408d473daf7de37186aca564058baf09311eb8562ef18",
+  "changelog": "LTMusic v3.8.0 (Build 14): Tối ưu toàn diện chuyển động Liquid Glass 120Hz (thanh Menu giọt nước phóng đại & tán sắc cầu vồng theo màu chủ đề, thanh tiến trình sao chổi đa tầng HDR 120fps, nút 3 chấm góc trên phải trình phát biến hình mở lựa chọn, cầu điều khiển hòa quyện Metaball), làm mới Trang chủ biên tập với Banner vuốt ngang & tab gạch chân phát sáng, Hàng chờ kéo thả trực tiếp + Tự động phát, Lời nhạc Karaoke quét sáng đa sắc, đường cong Spline EQ + Chuyển bài mượt, và thêm 3 chủ đề mới: Pha lê, Theo bìa, Đêm mưa.",
+  "publishedAt": "2026-12-31T07:01:23Z",
   "iosVersionName": "3.6.0",
   "iosBuildNumber": 16,
-  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.6.0/LTMusic-v3.6.0-Universal.ipa",
-  "iosChangelog": "LTMusic iOS/iPadOS 3.6.0 (build 16) thêm thấu kính Metal cho tab, công tắc, thanh tua, EQ và âm lượng. Chữ và biểu tượng phóng đại khi kéo, mép kính bắt sáng theo ngón tay. Nút hành động và ô tìm kiếm có hiệu ứng giọt nước. Giữ ổn định vị trí thanh tua khi lời bài hát thay đổi. Hỗ trợ iOS và iPadOS từ 16.0."
+  "ipaUrl": "https://github.com/sneaky29/ltmusic-releases/releases/download/v3.8.0/LTMusic-v3.6.0-Universal.ipa",
+  "iosChangelog": "LTMusic v3.8.0 (Build 14): Tối ưu toàn diện chuyển động Liquid Glass 120Hz (thanh Menu giọt nước phóng đại & tán sắc cầu vồng theo màu chủ đề, thanh tiến trình sao chổi đa tầng HDR 120fps, nút 3 chấm góc trên phải trình phát biến hình mở lựa chọn, cầu điều khiển hòa quyện Metaball), làm mới Trang chủ biên tập với Banner vuốt ngang & tab gạch chân phát sáng, Hàng chờ kéo thả trực tiếp + Tự động phát, Lời nhạc Karaoke quét sáng đa sắc, đường cong Spline EQ + Chuyển bài mượt, và thêm 3 chủ đề mới: Pha lê, Theo bìa, Đêm mưa."
 }
